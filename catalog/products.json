@@ -1,0 +1,2047 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-06-15",
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Velvet Rose Lipstick",
+      "brand": "Lumina",
+      "price": 28,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "A luxurious velvet-finish lipstick that delivers rich, long-lasting color with a comfortable matte texture.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#C08081"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#B56B75"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#D4A0A0"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#8B4553"
+        }
+      ],
+      "selectedColor": "#C08081",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "prod-2",
+      "name": "Nude Bliss Lip Gloss",
+      "brand": "Lumina",
+      "price": 22,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lip Gloss",
+      "description": "A high-shine, non-sticky lip gloss that glides on smoothly and leaves lips looking plump and radiant.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#E8C4B8"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#D4A98C"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#F0D5C8"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#C8A090"
+        }
+      ],
+      "selectedColor": "#E8C4B8",
+      "finish": "glossy",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-3",
+      "name": "Classic Red Lipstick",
+      "brand": "Lumina",
+      "price": 32,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "An iconic true-red lipstick with a satin finish that flatters every skin tone. Bold, confident, timeless.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#CC2936"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#B22234"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#DC143C"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#A52A2A"
+        }
+      ],
+      "selectedColor": "#CC2936",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "prod-4",
+      "name": "Berry Crush Lip Liner",
+      "brand": "Lumina",
+      "price": 18,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lip Liner",
+      "description": "A creamy, highly pigmented lip liner that defines and shapes lips with precision.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#8E3B5E"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#6B2D5B"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#A0456E"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#5C2142"
+        }
+      ],
+      "selectedColor": "#8E3B5E",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-5",
+      "name": "Peach Sorbet Lip Gloss",
+      "brand": "Lumina",
+      "price": 22,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lip Gloss",
+      "description": "A juicy, peach-tinted lip gloss infused with vitamin E for a nourishing, mirror-like shine.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#FFCBA4"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#FFB088"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#FFD4B2"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#E8A070"
+        }
+      ],
+      "selectedColor": "#FFCBA4",
+      "finish": "glossy",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-6",
+      "name": "Mauve Dream Lipstick",
+      "brand": "Lumina",
+      "price": 30,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "A dreamy mauve lipstick with a satin finish that delivers buildable color and all-day hydration.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#C8A2C8"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#9B72AA"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#B08BB5"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#D4B8D9"
+        }
+      ],
+      "selectedColor": "#C8A2C8",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-7",
+      "name": "Cinnamon Spice Lip Liner",
+      "brand": "Lumina",
+      "price": 18,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lip Liner",
+      "description": "A warm-toned lip liner in a rich cinnamon shade that creates the perfect contour for a fuller lip look.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#A0522D"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#8B4513"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#CD853F"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#6B3A2A"
+        }
+      ],
+      "selectedColor": "#A0522D",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-8",
+      "name": "Glass Candy Lip Gloss",
+      "brand": "Lumina",
+      "price": 24,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lip Gloss",
+      "description": "An ultra-glossy, crystal-clear lip gloss that gives a wet-look glass finish with a subtle vanilla scent.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#FFE4E1"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#FFF0F5"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#FFDDE8"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#FFC1CC"
+        }
+      ],
+      "selectedColor": "#FFE4E1",
+      "finish": "glossy",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-9",
+      "name": "Crimson Velvet Lipstick",
+      "brand": "Lumina",
+      "price": 34,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "A deeply pigmented crimson lipstick with a velvet matte finish that stays put through every occasion.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#990000"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#8B0000"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#B22222"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#A52019"
+        }
+      ],
+      "selectedColor": "#990000",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-10",
+      "name": "Honey Glaze Lip Oil",
+      "brand": "Lumina",
+      "price": 26,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lip Oil",
+      "description": "A nourishing lip oil that delivers sheer, buildable color with a glossy finish while deeply moisturizing lips.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#E8B84B"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#D4A037"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#F0C860"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#C49530"
+        }
+      ],
+      "selectedColor": "#E8B84B",
+      "finish": "glossy",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-11",
+      "name": "Dusty Rose Lipstick",
+      "brand": "Lumina",
+      "price": 28,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "An elegant dusty rose shade with a satin formula that blurs imperfections and leaves lips soft and supple.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#BC8F8F"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#C9A0A0"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#A67B7B"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#D4B0A0"
+        }
+      ],
+      "selectedColor": "#BC8F8F",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-12",
+      "name": "Porcelain Flawless Foundation",
+      "brand": "Lumina",
+      "price": 42,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "Foundation",
+      "description": "A medium-to-full coverage liquid foundation that blends seamlessly for a natural, flawless finish.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#FFF5EE"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#F5DEB3"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#FAEBD7"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#FAF0E6"
+        },
+        {
+          "name": "Shade 5",
+          "hex": "#FFE4C4"
+        }
+      ],
+      "selectedColor": "#FFF5EE",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "prod-13",
+      "name": "Warm Sand Concealer",
+      "brand": "Lumina",
+      "price": 28,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "Concealer",
+      "description": "A creamy, crease-proof concealer that covers dark circles and blemishes while brightening the under-eye area.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#D2B48C"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#C8AD7F"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#DEB887"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#E8D0A8"
+        }
+      ],
+      "selectedColor": "#D2B48C",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-14",
+      "name": "Golden Honey Bronzer",
+      "brand": "Lumina",
+      "price": 36,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "Bronzer",
+      "description": "A silky-smooth bronzer that adds a natural sun-kissed warmth to the face with buildable, blendable color.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#DAA520"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#CD9B1D"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#B8860B"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#E8B830"
+        }
+      ],
+      "selectedColor": "#DAA520",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-15",
+      "name": "Rose Petal Blush",
+      "brand": "Lumina",
+      "price": 30,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "Blush",
+      "description": "A finely milled powder blush that delivers a natural, rosy flush of color with a soft-focus effect.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#E8ADAA"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#FF6B81"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#FF8FAB"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#D4767C"
+        }
+      ],
+      "selectedColor": "#E8ADAA",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "prod-16",
+      "name": "Caramel Glow Foundation",
+      "brand": "Lumina",
+      "price": 42,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "Foundation",
+      "description": "A radiant-finish foundation for medium skin tones that evens out complexion and delivers a luminous glow.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#C68E4E"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#B57B3E"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#D4A060"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#A86B2E"
+        }
+      ],
+      "selectedColor": "#C68E4E",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-17",
+      "name": "Ivory Highlighter",
+      "brand": "Lumina",
+      "price": 32,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "Highlighter",
+      "description": "A baked highlighter that imparts a luminous, pearlescent sheen on the high points of the face.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#FFFFF0"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#FFF8DC"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#FAFAD2"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#FFEFD5"
+        }
+      ],
+      "selectedColor": "#FFFFF0",
+      "finish": "metallic",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-18",
+      "name": "Espresso Contour Stick",
+      "brand": "Lumina",
+      "price": 26,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "Contour",
+      "description": "A creamy contour stick that sculpts and defines facial features with natural-looking shadow and dimension.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#6F4E37"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#5C3D2E"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#7B5B3A"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#4A3728"
+        }
+      ],
+      "selectedColor": "#6F4E37",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-19",
+      "name": "Coral Sunset Blush",
+      "brand": "Lumina",
+      "price": 30,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "Blush",
+      "description": "A warm coral blush that mimics a natural post-vacation flush. Buildable formula for a customizable pop of color.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#FF6F61"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#FF8C69"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#E76F51"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#FF7F7F"
+        }
+      ],
+      "selectedColor": "#FF6F61",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-20",
+      "name": "Medium Tan CC Cream",
+      "brand": "Lumina",
+      "price": 38,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "CC Cream",
+      "description": "A color-correcting CC cream with SPF 30 that hydrates, protects, and provides light, natural coverage.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#C49A6C"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#B08858"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#D4AD7A"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#A87D48"
+        }
+      ],
+      "selectedColor": "#C49A6C",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-21",
+      "name": "Champagne Pop Highlighter",
+      "brand": "Lumina",
+      "price": 34,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "Highlighter",
+      "description": "A fan-favorite champagne-gold highlighter that delivers an intense metallic glow.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#F7E7CE"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#EED9B6"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#F0DFC0"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#DCC8A0"
+        }
+      ],
+      "selectedColor": "#F7E7CE",
+      "finish": "metallic",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-22",
+      "name": "Deep Espresso Setting Powder",
+      "brand": "Lumina",
+      "price": 36,
+      "currency": "EUR",
+      "category": "Face",
+      "subcategory": "Setting Powder",
+      "description": "A micro-fine translucent setting powder that locks makeup in place for up to 16 hours without flashback.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#C19A6B"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#D2B48C"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#8B7355"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#A67B5B"
+        }
+      ],
+      "selectedColor": "#C19A6B",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-23",
+      "name": "Midnight Noir Eyeliner",
+      "brand": "Lumina",
+      "price": 20,
+      "currency": "EUR",
+      "category": "Eyes",
+      "subcategory": "Lip Liner",
+      "description": "An ultra-precise felt-tip liquid eyeliner that delivers intense black lines that last all day without smudging.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#1C1C1C"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#2C2C2C"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#36454F"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#0C0C0C"
+        }
+      ],
+      "selectedColor": "#1C1C1C",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-24",
+      "name": "Smoky Quartz Eyeshadow Palette",
+      "brand": "Lumina",
+      "price": 52,
+      "currency": "EUR",
+      "category": "Eyes",
+      "subcategory": "Eyeshadow Palette",
+      "description": "A 12-shade eyeshadow palette featuring warm-toned browns and shimmers perfect for creating smoky eye looks.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#A0522D"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#8B7355"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#C19A6B"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#6B4226"
+        },
+        {
+          "name": "Shade 5",
+          "hex": "#D2B48C"
+        }
+      ],
+      "selectedColor": "#A0522D",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "prod-25",
+      "name": "Champagne Shimmer Eyeshadow",
+      "brand": "Lumina",
+      "price": 24,
+      "currency": "EUR",
+      "category": "Eyes",
+      "subcategory": "Eyeshadow",
+      "description": "A single-shadow champagne shimmer that catches the light beautifully.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#F7E7CE"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#EEDCBE"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#F5E1C8"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#DEB887"
+        }
+      ],
+      "selectedColor": "#F7E7CE",
+      "finish": "metallic",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-26",
+      "name": "Emerald Envy Eyeshadow",
+      "brand": "Lumina",
+      "price": 26,
+      "currency": "EUR",
+      "category": "Eyes",
+      "subcategory": "Eyeshadow",
+      "description": "A richly pigmented emerald green eyeshadow with a metallic finish that makes a bold statement.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#50C878"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#2E8B57"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#3CB371"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#00804B"
+        }
+      ],
+      "selectedColor": "#50C878",
+      "finish": "metallic",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-27",
+      "name": "Voluminous Noir Mascara",
+      "brand": "Lumina",
+      "price": 28,
+      "currency": "EUR",
+      "category": "Eyes",
+      "subcategory": "Mascara",
+      "description": "A buildable mascara that adds dramatic volume and length without clumping. Smudge-proof and flake-free.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#0A0A0A"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#1A1A2E"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#2B2B2B"
+        }
+      ],
+      "selectedColor": "#0A0A0A",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "prod-28",
+      "name": "Rose Gold Eyeshadow",
+      "brand": "Lumina",
+      "price": 24,
+      "currency": "EUR",
+      "category": "Eyes",
+      "subcategory": "Eyeshadow",
+      "description": "A stunning rose gold metallic eyeshadow that transitions beautifully from day to night.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#B76E79"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#C78D97"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#D4A0A8"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#E8B4BC"
+        }
+      ],
+      "selectedColor": "#B76E79",
+      "finish": "metallic",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-29",
+      "name": "Cobalt Drama Gel Liner",
+      "brand": "Lumina",
+      "price": 22,
+      "currency": "EUR",
+      "category": "Eyes",
+      "subcategory": "Lip Liner",
+      "description": "A waterproof gel eyeliner in a striking cobalt blue that delivers bold, precise lines.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#0047AB"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#003399"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#0052CC"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#002366"
+        }
+      ],
+      "selectedColor": "#0047AB",
+      "finish": "glossy",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-30",
+      "name": "Copper Glitter Eyeshadow",
+      "brand": "Lumina",
+      "price": 26,
+      "currency": "EUR",
+      "category": "Eyes",
+      "subcategory": "Eyeshadow",
+      "description": "A dazzling pressed-glitter eyeshadow in a warm copper tone that adds instant sparkle.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#B87333"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#DA8A47"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#CD7F32"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#A0632C"
+        }
+      ],
+      "selectedColor": "#B87333",
+      "finish": "metallic",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-31",
+      "name": "Lavender Haze Eyeshadow",
+      "brand": "Lumina",
+      "price": 24,
+      "currency": "EUR",
+      "category": "Eyes",
+      "subcategory": "Eyeshadow",
+      "description": "A dreamy lavender eyeshadow with a soft satin finish that creates ethereal, romantic eye looks.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#9B89B3"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#B8A9C9"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#7B68AE"
+        },
+        {
+          "name": "Shade 4",
+          "hex": "#C8B8DB"
+        }
+      ],
+      "selectedColor": "#9B89B3",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "prod-32",
+      "name": "Lengthening Noir Mascara",
+      "brand": "Lumina",
+      "price": 30,
+      "currency": "EUR",
+      "category": "Eyes",
+      "subcategory": "Mascara",
+      "description": "A fiber-infused lengthening mascara that creates dramatic, fanned-out lashes.",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?q=80&w=800&auto=format&fit=crop"
+      ],
+      "colors": [
+        {
+          "name": "Shade 1",
+          "hex": "#1B1B1B"
+        },
+        {
+          "name": "Shade 2",
+          "hex": "#2F2F2F"
+        },
+        {
+          "name": "Shade 3",
+          "hex": "#3D3D3D"
+        }
+      ],
+      "selectedColor": "#1B1B1B",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-001",
+      "name": "Ruby Woo",
+      "brand": "MAC",
+      "price": 23.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Iconic matte red lipstick. Intense colour with a completely matte finish. Long-wearing, non-feathering formula.",
+      "images": [
+        "https://www.maccosmetics.com/media/export/cms/products/640x600/mac_sku_M2LP11_640x600_0.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Ruby Woo",
+          "hex": "#9B1B30"
+        }
+      ],
+      "selectedColor": "#9B1B30",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "lip-002",
+      "name": "Velvet Teddy",
+      "brand": "MAC",
+      "price": 23.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Deep-tone beige matte lipstick. A best-selling muted pinkish-brown shade with a matte finish.",
+      "images": [
+        "https://www.maccosmetics.com/media/export/cms/products/640x600/mac_sku_M2LP34_640x600_0.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Velvet Teddy",
+          "hex": "#B5765A"
+        }
+      ],
+      "selectedColor": "#B5765A",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-003",
+      "name": "Lip Cheat Pillow Talk",
+      "brand": "Charlotte Tilbury",
+      "price": 25.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Award-winning, bestselling nude-pink lip liner that perfects and enhances your natural lip shape.",
+      "images": [
+        "https://www.charlottetilbury.com/media/catalog/product/6/4/640x600_lip_cheat_pillow_talk.png"
+      ],
+      "colors": [
+        {
+          "name": "Pillow Talk Original",
+          "hex": "#C9928B"
+        },
+        {
+          "name": "Pillow Talk Medium",
+          "hex": "#B07468"
+        },
+        {
+          "name": "Pillow Talk Deep",
+          "hex": "#8B5A4A"
+        }
+      ],
+      "selectedColor": "#C9928B",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-004",
+      "name": "Matte Revolution Pillow Talk",
+      "brand": "Charlotte Tilbury",
+      "price": 32.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Matte lipstick in the iconic Pillow Talk shade. Buildable, hydrating matte formula with a cashmere finish.",
+      "images": [
+        "https://www.charlottetilbury.com/media/catalog/product/6/4/640x600_matte_revolution_pillow_talk.png"
+      ],
+      "colors": [
+        {
+          "name": "Pillow Talk Original",
+          "hex": "#C9928B"
+        },
+        {
+          "name": "Pillow Talk Medium",
+          "hex": "#B07468"
+        },
+        {
+          "name": "Pillow Talk Deep",
+          "hex": "#8B5A4A"
+        }
+      ],
+      "selectedColor": "#C9928B",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-005",
+      "name": "Rouge Volupt\u00e9 Shine",
+      "brand": "Yves Saint Laurent",
+      "price": 38.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "A medium-to-full coverage, hydrating shine lipstick that melts onto lips with a glossy finish and pomegranate fragrance.",
+      "images": [
+        "https://www.yslbeautyus.com/media/export/cms/products/640x600/ysl_rouge_volupte_shine_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Nude Lavalli\u00e8re",
+          "hex": "#D4A090"
+        },
+        {
+          "name": "Rose Saint Germain",
+          "hex": "#E8918A"
+        },
+        {
+          "name": "Rouge Tuxedo",
+          "hex": "#C72C3B"
+        },
+        {
+          "name": "Corail Spontini",
+          "hex": "#E87C6A"
+        }
+      ],
+      "selectedColor": "#D4A090",
+      "finish": "glossy",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "lip-006",
+      "name": "Rouge Dior",
+      "brand": "Dior",
+      "price": 40.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "The iconic Dior lipstick with 24h wear and floral lip care. Enriched with red peony extract for comfortable, long-wearing colour.",
+      "images": [
+        "https://www.dior.com/dw/image/v2/BDTV_PRD/on/demandware.static/-/Sites-master_dior/default/640x600_rouge_dior.jpg"
+      ],
+      "colors": [
+        {
+          "name": "999 Rouge Dior",
+          "hex": "#C72C3B"
+        },
+        {
+          "name": "772 Classic",
+          "hex": "#B85C6A"
+        },
+        {
+          "name": "100 Nude Look",
+          "hex": "#D4A494"
+        },
+        {
+          "name": "858 Rouge Passion",
+          "hex": "#A51C30"
+        }
+      ],
+      "selectedColor": "#C72C3B",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "lip-007",
+      "name": "Lip Velvet",
+      "brand": "Burberry",
+      "price": 35.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Rich, velvety matte lipstick with intense colour payoff. Lightweight, non-drying formula with a soft, velvety finish.",
+      "images": [
+        "https://www.burberry.com/media/export/cms/products/640x600/burberry_lip_velvet_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Military Red",
+          "hex": "#9B1B30"
+        },
+        {
+          "name": "Fawn",
+          "hex": "#C4997A"
+        },
+        {
+          "name": "Crimson",
+          "hex": "#B22234"
+        }
+      ],
+      "selectedColor": "#9B1B30",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-008",
+      "name": "Soft Matte Lip Cream",
+      "brand": "NYX Professional Makeup",
+      "price": 7.5,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Matte lip cream that goes on silky smooth and sets to a matte finish. Lightweight, non-drying formula.",
+      "images": [
+        "https://www.nyxcosmetics.com/media/export/cms/products/640x600/nyx_soft_matte_lip_cream_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Cannes",
+          "hex": "#C9887A"
+        },
+        {
+          "name": "Copenhagen",
+          "hex": "#8B2E3B"
+        },
+        {
+          "name": "Stockholm",
+          "hex": "#D4A494"
+        },
+        {
+          "name": "Rome",
+          "hex": "#B56A6A"
+        },
+        {
+          "name": "Abu Dhabi",
+          "hex": "#C9A08A"
+        }
+      ],
+      "selectedColor": "#C9887A",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-009",
+      "name": "Lip Lingerie",
+      "brand": "NYX Professional Makeup",
+      "price": 8.5,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Matte liquid lipstick in a range of flattering nude shades. Smooth, buttery formula with a plush matte finish.",
+      "images": [
+        "https://www.nyxcosmetics.com/media/export/cms/products/640x600/nyx_lip_lingerie_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Exotic",
+          "hex": "#C9887A"
+        },
+        {
+          "name": "Bedtime Flirt",
+          "hex": "#D4A494"
+        },
+        {
+          "name": "Embellishment",
+          "hex": "#B5765A"
+        },
+        {
+          "name": "Teddy",
+          "hex": "#A0785C"
+        }
+      ],
+      "selectedColor": "#C9887A",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-010",
+      "name": "Powermatte Lip Pigment",
+      "brand": "NARS",
+      "price": 28.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Full-coverage, ultra-matte liquid lipstick with intense pigment. Featherweight, flexible formula that lasts up to 12 hours.",
+      "images": [
+        "https://www.narscosmetics.com/media/export/cms/products/640x600/nars_powermatte_lip_pigment_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "American Woman",
+          "hex": "#9B4A5A"
+        },
+        {
+          "name": "Starwoman",
+          "hex": "#B22234"
+        },
+        {
+          "name": "Don't Stop",
+          "hex": "#C72C3B"
+        },
+        {
+          "name": "Get It On",
+          "hex": "#C9928B"
+        }
+      ],
+      "selectedColor": "#9B4A5A",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-011",
+      "name": "Audacious Lipstick",
+      "brand": "NARS",
+      "price": 34.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Full-coverage, satin-finish lipstick in a single stroke. Enriched with ingredients that smooth and nourish lips.",
+      "images": [
+        "https://www.narscosmetics.com/media/export/cms/products/640x600/nars_audacious_lipstick_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Anita",
+          "hex": "#D4A090"
+        },
+        {
+          "name": "Anna",
+          "hex": "#E8918A"
+        },
+        {
+          "name": "Barbara",
+          "hex": "#B5765A"
+        },
+        {
+          "name": "Brigitte",
+          "hex": "#C72C3B"
+        }
+      ],
+      "selectedColor": "#D4A090",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-012",
+      "name": "Gloss Bomb Universal Lip Luminizer",
+      "brand": "Fenty Beauty",
+      "price": 21.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Universal lip luminizer that delivers explosive shine in a non-sticky formula. Shea butter enriched for hydration.",
+      "images": [
+        "https://www.fentybeauty.com/media/export/cms/products/640x600/fenty_gloss_bomb_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Fenty Glow",
+          "hex": "#E8B4A0"
+        },
+        {
+          "name": "Fu$$y",
+          "hex": "#F0C0B0"
+        },
+        {
+          "name": "Cheeky",
+          "hex": "#E8918A"
+        },
+        {
+          "name": "Hot Chocolit",
+          "hex": "#A07050"
+        }
+      ],
+      "selectedColor": "#E8B4A0",
+      "finish": "glossy",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "lip-013",
+      "name": "Stunna Lip Paint",
+      "brand": "Fenty Beauty",
+      "price": 27.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Long-wear, soft matte liquid lipstick. Weightless, transfer-resistant formula with a precision wand applicator.",
+      "images": [
+        "https://www.fentybeauty.com/media/export/cms/products/640x600/fenty_stunna_lip_paint_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Uncensored",
+          "hex": "#C72C3B"
+        },
+        {
+          "name": "Unattached",
+          "hex": "#E87C6A"
+        },
+        {
+          "name": "Unveil",
+          "hex": "#8B5A4A"
+        }
+      ],
+      "selectedColor": "#C72C3B",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-014",
+      "name": "L'Absolu Rouge",
+      "brand": "Lanc\u00f4me",
+      "price": 35.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Iconic satin lipstick enriched with Pro-Xylane\u2122 for 8-hour hydration. Creamy, comfortable texture with a luminous finish.",
+      "images": [
+        "https://www.lancome.com/media/export/cms/products/640x600/lancome_labsolu_rouge_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "132 Caprice",
+          "hex": "#C72C3B"
+        },
+        {
+          "name": "06 Rose Rose",
+          "hex": "#D4A090"
+        },
+        {
+          "name": "368 Rose Lanc\u00f4me",
+          "hex": "#B85C6A"
+        },
+        {
+          "name": "189 Rouge Amour",
+          "hex": "#9B1B30"
+        }
+      ],
+      "selectedColor": "#C72C3B",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-015",
+      "name": "Le Rouge Deep Velvet",
+      "brand": "Givenchy",
+      "price": 36.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Velvety matte lipstick with intense colour and a powdery soft finish. Enriched with hyaluronic acid for comfort.",
+      "images": [
+        "https://www.givenchybeauty.com/media/export/cms/products/640x600/givenchy_le_rouge_deep_velvet_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "N37 Rouge Graine",
+          "hex": "#9B1B30"
+        },
+        {
+          "name": "N33 L'Interdit",
+          "hex": "#C72C3B"
+        },
+        {
+          "name": "N27 Rouge Infus\u00e9",
+          "hex": "#A51C30"
+        }
+      ],
+      "selectedColor": "#9B1B30",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-016",
+      "name": "Metallic Lip",
+      "brand": "Pat McGrath Labs",
+      "price": 25.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Opulent metallic lip colour with a mirror-like, multidimensional finish. Luxuriously creamy, buildable formula.",
+      "images": [
+        "https://www.patmcgrath.com/media/export/cms/products/640x600/pat_mcgrath_metallic_lip_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Gold",
+          "hex": "#D4A432"
+        },
+        {
+          "name": "Astral Luna Gold",
+          "hex": "#C9A030"
+        },
+        {
+          "name": "Pale Fire Nectar",
+          "hex": "#E8B4A0"
+        }
+      ],
+      "selectedColor": "#D4A432",
+      "finish": "metallic",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-017",
+      "name": "Lip Fetish Divinyl",
+      "brand": "Pat McGrath Labs",
+      "price": 28.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "High-shine lip colour with a vinyl-like finish. Cushiony, comfortable formula with intense pigment and mirror-like shine.",
+      "images": [
+        "https://www.patmcgrath.com/media/export/cms/products/640x600/pat_mcgrath_lip_fetish_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Divine Rose",
+          "hex": "#D4A090"
+        },
+        {
+          "name": "Blow Up",
+          "hex": "#E8918A"
+        },
+        {
+          "name": "Nude Temptress",
+          "hex": "#C9928B"
+        }
+      ],
+      "selectedColor": "#D4A090",
+      "finish": "glossy",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-018",
+      "name": "Lipstick",
+      "brand": "Chanel",
+      "price": 42.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Rouge Allure luminous satin lip colour. Intense, long-wearing colour with a luminous satin finish and ultra-comfortable texture.",
+      "images": [
+        "https://www.chanel.com/media/export/cms/products/640x600/chanel_rouge_allure_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "99 Pirate",
+          "hex": "#C72C3B"
+        },
+        {
+          "name": "99 Independant",
+          "hex": "#9B1B30"
+        },
+        {
+          "name": "176 Independante",
+          "hex": "#B22234"
+        }
+      ],
+      "selectedColor": "#C72C3B",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": true,
+      "arFilter": true
+    },
+    {
+      "id": "lip-019",
+      "name": "Rouge G de Guerlain",
+      "brand": "Guerlain",
+      "price": 39.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Customizable lipstick with a jewel-case design. Enriched with wild mango and jojoba oil for hydration with a luminous satin finish.",
+      "images": [
+        "https://www.guerlain.com/media/export/cms/products/640x600/guerlain_rouge_g_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "N\u00b025 Garance",
+          "hex": "#C72C3B"
+        },
+        {
+          "name": "N\u00b003 Gemma",
+          "hex": "#D4A090"
+        },
+        {
+          "name": "N\u00b0214 Ana\u00efs",
+          "hex": "#B85C6A"
+        }
+      ],
+      "selectedColor": "#C72C3B",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-020",
+      "name": "Super Lustrous Lipstick",
+      "brand": "Revlon",
+      "price": 10.99,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Iconic lipstick with 80 years of expertise. Creamy, hydrating formula with vitamin E and avocado oil for smooth, conditioned lips.",
+      "images": [
+        "https://www.revlon.com/media/export/cms/products/640x600/revlon_super_lustrous_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Certainly Red",
+          "hex": "#C72C3B"
+        },
+        {
+          "name": "Rum Raisin",
+          "hex": "#8B5A4A"
+        },
+        {
+          "name": "Pink in the Afternoon",
+          "hex": "#D4A090"
+        },
+        {
+          "name": "Toast of New York",
+          "hex": "#A07050"
+        }
+      ],
+      "selectedColor": "#C72C3B",
+      "finish": "satin",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-021",
+      "name": "Vice Lipstick",
+      "brand": "Urban Decay",
+      "price": 22.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "High-impact metallic lipstick with an addictive cream formula. Packed with pigment and a blend of nourishing ingredients.",
+      "images": [
+        "https://www.urbandecay.com/media/export/cms/products/640x600/ud_vice_lipstick_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Big Bang",
+          "hex": "#D4A432"
+        },
+        {
+          "name": "Pandemonium",
+          "hex": "#8B2E3B"
+        },
+        {
+          "name": "Fireball",
+          "hex": "#E87C6A"
+        }
+      ],
+      "selectedColor": "#D4A432",
+      "finish": "metallic",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-022",
+      "name": "Colour Riche Shine Lipstick",
+      "brand": "L'Or\u00e9al Paris",
+      "price": 12.99,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "High-shine lipstick with glossy, luminous finish. Enriched with argan oil and vitamin E for hydration and smooth application.",
+      "images": [
+        "https://www.lorealparis.com/media/export/cms/products/640x600/loreal_colour_riche_shine_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Burnished Blush",
+          "hex": "#D4A090"
+        },
+        {
+          "name": "Glistening Berry",
+          "hex": "#B85C6A"
+        },
+        {
+          "name": "Sparkling Rose",
+          "hex": "#E8918A"
+        }
+      ],
+      "selectedColor": "#D4A090",
+      "finish": "glossy",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-023",
+      "name": "Color Sensational Matte Lipstick",
+      "brand": "Maybelline",
+      "price": 8.99,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Matte lipstick with honey nectar for a sensuous finish. Bold, crisp colour with a smooth, non-drying matte texture.",
+      "images": [
+        "https://www.maybelline.com/media/export/cms/products/640x600/maybelline_color_sensational_matte_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Touch of Spice",
+          "hex": "#B5765A"
+        },
+        {
+          "name": "Divine Wine",
+          "hex": "#8B2E3B"
+        },
+        {
+          "name": "Daringly Nude",
+          "hex": "#D4A494"
+        },
+        {
+          "name": "Rich Ruby",
+          "hex": "#9B1B30"
+        }
+      ],
+      "selectedColor": "#B5765A",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-024",
+      "name": "Lip Maestro",
+      "brand": "Giorgio Armani",
+      "price": 38.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "The first lip lacquer with a matte, velvety finish. Micro-fine pigments deliver intense colour with a soft, comfortable feel.",
+      "images": [
+        "https://www.armanibeauty.com/media/export/cms/products/640x600/armani_lip_maestro_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "400 Four Hundred",
+          "hex": "#C72C3B"
+        },
+        {
+          "name": "500 Blush",
+          "hex": "#C9928B"
+        },
+        {
+          "name": "200 Flesh",
+          "hex": "#B5765A"
+        },
+        {
+          "name": "405 Sultan",
+          "hex": "#9B1B30"
+        }
+      ],
+      "selectedColor": "#C72C3B",
+      "finish": "matte",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    },
+    {
+      "id": "lip-025",
+      "name": "Fetishkiss Lipstick",
+      "brand": "Huda Beauty",
+      "price": 25.0,
+      "currency": "EUR",
+      "category": "Lips",
+      "subcategory": "Lipstick",
+      "description": "Metallic, multidimensional lip colour with a lightweight, buildable formula. Creates a foiled, liquid-metal effect on lips.",
+      "images": [
+        "https://hudabeauty.com/media/export/cms/products/640x600/huda_fetishkiss_640x600.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Interview",
+          "hex": "#D4A432"
+        },
+        {
+          "name": "Game Changer",
+          "hex": "#E87C6A"
+        },
+        {
+          "name": "Rendez-Vous",
+          "hex": "#B85C6A"
+        }
+      ],
+      "selectedColor": "#D4A432",
+      "finish": "metallic",
+      "buyUrl": "",
+      "inStock": true,
+      "featured": false,
+      "arFilter": true
+    }
+  ]
+}

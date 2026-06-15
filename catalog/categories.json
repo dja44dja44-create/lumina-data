@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-06-15",
+  "categories": [
+    {
+      "id": "lips",
+      "name": "Lèvres",
+      "nameEn": "Lips",
+      "icon": "Heart",
+      "color": "#E8ADAA",
+      "subcategories": ["Lipstick", "Lip Gloss", "Lip Liner", "Lip Oil", "Lip Cream", "Lip Paint", "Lip Pigment"]
+    },
+    {
+      "id": "eyes",
+      "name": "Yeux",
+      "nameEn": "Eyes",
+      "icon": "Eye",
+      "color": "#9B89B3",
+      "subcategories": ["Eyeshadow", "Eyeshadow Palette", "Eyeliner", "Gel Liner", "Mascara"]
+    },
+    {
+      "id": "face",
+      "name": "Teint",
+      "nameEn": "Face",
+      "icon": "Sparkles",
+      "color": "#DAA520",
+      "subcategories": ["Foundation", "Concealer", "Bronzer", "Blush", "Highlighter", "Contour", "CC Cream", "Setting Powder"]
+    },
+    {
+      "id": "skincare",
+      "name": "Skincare",
+      "nameEn": "Skincare",
+      "icon": "Droplets",
+      "color": "#50C878",
+      "subcategories": ["Moisturizer", "Serum", "Cleanser", "SPF"]
+    }
+  ]
+}
